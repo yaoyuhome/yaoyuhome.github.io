@@ -1,5 +1,10 @@
 [
   {
+    "slug": "pinglatch",
+    "name": "PingLatch",
+    "subtitle": "Auto-Snooze Alerts & Timers"
+  },
+  {
     "slug": "platooncal",
     "name": "PlatoonCal",
     "subtitle": "Fire, Police & EMS Shifts"
