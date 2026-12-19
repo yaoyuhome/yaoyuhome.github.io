@@ -13,5 +13,10 @@
     "slug": "spindletap",
     "name": "SpindleTap",
     "subtitle": "CNC Speeds, Feeds & Tap Chart"
+  },
+  {
+    "slug": "vellumdeck",
+    "name": "VellumDeck",
+    "subtitle": "Zero-Setup FSRS Flashcards"
   }
 ]
