@@ -1,5 +1,10 @@
 [
   {
+    "slug": "chalkbloom",
+    "name": "ChalkBloom",
+    "subtitle": "Joyful Teacher Lesson Planner"
+  },
+  {
     "slug": "pinglatch",
     "name": "PingLatch",
     "subtitle": "Auto-Snooze Alerts & Timers"
